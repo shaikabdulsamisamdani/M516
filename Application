@@ -1,0 +1,10 @@
+M516 Customer Churn Prediction Application
+
+Local Application URL:
+http://localhost:8501
+
+To run the application:
+1. Open the project folder.
+2. Open the terminal.
+3. Run: python -m streamlit run app.py
+4. Open http://localhost:8501 in your browser.
